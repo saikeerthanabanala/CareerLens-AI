@@ -1,0 +1,6 @@
+{
+  "name": "CareerLens AI",
+  "description": "See Your Resume Through Recruiters' Eyes - AI-powered multi-agent resume analysis and cover letter generator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
