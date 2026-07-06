@@ -1,5 +1,5 @@
 
-# 🔍 CareerLens AI — Multi-Agent Resume Auditor & Tailoring Engine
+# 🔍 CareerLens AI — See Your Resume Through Recruiters' Eyes
 
 CareerLens AI is an advanced, high-density professional resume auditor and optimization dashboard. Powered by a specialized multi-agent orchestrator utilizing Google's Gemini models via the official `@google/genai` SDK, it breaks down, analyzes, proofreads, formats, and tailors candidate resumes with recruiter-level precision.
 
